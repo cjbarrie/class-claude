@@ -23,7 +23,7 @@ The skills are not magic. Each one is a markdown file (`SKILL.md`) containing th
 ### 2. Clone this repository
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/cjbarrie/class-claude
 cd class-claude
 ```
 
